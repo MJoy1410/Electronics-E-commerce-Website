@@ -1,0 +1,108 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Mar 10, 2026, 8:39:24 PM
+    Author     : Trần Minh Tuấn
+*/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial;
+}
+
+body{
+background:#f4f6fb;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+/* CARD */
+
+.form-card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+width:500px;
+}
+
+.form-card h2{
+margin-bottom:20px;
+color:#1e293b;
+}
+
+/* FORM */
+
+.form-group{
+margin-bottom:15px;
+}
+
+label{
+display:block;
+margin-bottom:5px;
+font-size:14px;
+color:#475569;
+}
+
+input,select,textarea{
+width:100%;
+padding:10px;
+border:1px solid #ddd;
+border-radius:6px;
+}
+
+textarea{
+resize:none;
+height:80px;
+}
+
+/* GRID */
+
+.row{
+display:flex;
+gap:10px;
+}
+
+.row .form-group{
+flex:1;
+}
+
+/* BUTTONS */
+
+.buttons{
+margin-top:20px;
+display:flex;
+justify-content:flex-end;
+gap:10px;
+}
+
+.save-btn{
+padding:10px 15px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.save-btn:hover{
+background:#1d4ed8;
+}
+
+.cancel-btn{
+padding:10px 15px;
+background:#e2e8f0;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.cancel-btn:hover{
+background:#cbd5e1;
+}

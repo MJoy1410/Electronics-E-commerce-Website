@@ -1,0 +1,207 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Mar 9, 2026, 8:16:42 PM
+    Author     : Trần Minh Tuấn
+*/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial;
+}
+
+body{
+display:flex;
+background:#f4f6fb;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:230px;
+height:100vh;
+background:#1e293b;
+color:white;
+padding:25px 15px;
+position:fixed;
+}
+
+.logo{
+font-size:20px;
+font-weight:bold;
+margin-bottom:30px;
+color:#38bdf8;
+}
+
+.menu a{
+display:block;
+color:white;
+text-decoration:none;
+padding:12px 15px;
+margin-bottom:8px;
+border-radius:6px;
+}
+
+.menu a i{
+margin-right:10px;
+}
+
+.menu a:hover{
+background:#334155;
+}
+
+/* MAIN */
+
+.main{
+margin-left:230px;
+width:100%;
+padding:25px;
+}
+
+/* TOPBAR */
+
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:25px;
+}
+
+.topbar h2{
+color:#1e293b;
+}
+
+.create-btn{
+padding:10px 15px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.create-btn:hover{
+background:#1d4ed8;
+}
+
+/* TABLE */
+
+.table-container{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+padding:12px;
+text-align:left;
+border-bottom:1px solid #eee;
+}
+
+th{
+background:#f1f5f9;
+}
+
+/* STATUS */
+
+.status{
+padding:5px 10px;
+border-radius:5px;
+font-size:13px;
+}
+
+.active{
+background:#dcfce7;
+color:#166534;
+}
+
+.locked{
+background:#fee2e2;
+color:#991b1b;
+}
+
+/* ACTION ICON */
+
+.actions i{
+margin-right:12px;
+cursor:pointer;
+}
+
+.edit{
+color:#2563eb;
+}
+
+.delete{
+color:#ef4444;
+}
+
+/* ACTION BUTTON */
+
+.btn{
+    text-decoration: none;
+    padding:6px 12px;
+    border-radius:6px;
+    font-size:13px;
+    font-weight:500;
+    margin-right:6px;
+    color:white;
+    display:inline-block;
+    transition:0.2s;
+}
+
+/* UPDATE */
+
+.update{
+    background:#3b82f6;
+}
+
+.update:hover{
+    background:#2563eb;
+}
+
+/* ACTIVE */
+
+.active{
+    background:#10b981;
+}
+
+.active:hover{
+    background:#059669;
+}
+
+/* DEACTIVE */
+
+.deactive{
+    background:#f59e0b;
+}
+
+.deactive:hover{
+    background:#d97706;
+}
+
+/* DELETE */
+
+.delete{
+    background:#ef4444;
+}
+
+.delete:hover{
+    background:#dc2626;
+}
+td form{
+    display:inline;
+}
+
+tr:hover{
+    background:#f8fafc;
+}

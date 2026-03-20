@@ -1,0 +1,56 @@
+<%-- any content can be specified here e.g.: --%>
+<%@ page pageEncoding="UTF-8" %>
+<%@taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<link rel="stylesheet" href="${pageContext.request.contextPath}/style/shop.css"/>
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-microchip"></i> Mjoy Tech ${sessionScope.user.account}
+    </div>
+
+    <div class="menu">
+
+        <a href="${pageContext.request.contextPath}/Main?action=view&service=product">
+            <i class="fa-solid fa-box"></i> All Products
+        </a>
+
+        <a href="${pageContext.request.contextPath}/Main?action=list&service=cart">
+            <i class="fa-solid fa-cart-shopping"></i> Cart
+        </a>     
+
+        <c:if test="${not empty sessionScope.user}">
+            <a href="${pageContext.request.contextPath}/Main?action=history&service=order">
+                <i class="fa-solid fa-cart-shopping"></i> History Order
+            </a>
+        </c:if>
+
+
+        <c:if test="${sessionScope.user.roleInSystem == 1}">
+            <a href="${pageContext.request.contextPath}/Main?action=adminPage&service=account">
+                <i class="fa-solid fa-cart-shopping"></i> Admin Page
+            </a>
+        </c:if>
+
+        <c:choose>
+            <c:when test="${not empty sessionScope.user}">
+                <a href="${pageContext.request.contextPath}/Main?action=logout">
+                    <i class="fa-solid fa-right-from-bracket"></i> Logout
+                </a>
+            </c:when>
+            <c:otherwise>
+                <a href="${pageContext.request.contextPath}/Main?action=login">
+                    <i class="fa-solid fa-right-to-bracket"></i> Login
+                </a>
+
+            </c:otherwise>
+        </c:choose>
+
+
+
+    </div>
+
+</div>

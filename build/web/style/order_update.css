@@ -1,0 +1,87 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Mar 13, 2026, 12:01:41 AM
+    Author     : Trần Minh Tuấn
+*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, Arial;
+}
+
+body{
+    background:#f4f6fb;
+    padding:30px;
+}
+
+.form-card{
+    max-width:500px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+h2{
+    margin-bottom:20px;
+    color:#1e293b;
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:500;
+    color:#374151;
+}
+
+input, select{
+    width:100%;
+    padding:9px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    font-size:14px;
+}
+
+input[readonly]{
+    background:#f3f4f6;
+}
+
+.buttons{
+    margin-top:20px;
+}
+
+.btn{
+    padding:9px 16px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.save{
+    background:#10b981;
+    color:white;
+}
+
+.save:hover{
+    background:#059669;
+}
+
+.cancel{
+    background:#ef4444;
+    color:white;
+    text-decoration:none;
+    padding:9px 16px;
+    border-radius:6px;
+    margin-left:10px;
+}

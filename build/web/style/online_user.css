@@ -1,0 +1,67 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Mar 10, 2026, 10:19:27 PM
+    Author     : Trần Minh Tuấn
+*/
+
+/* MAIN */
+
+.main{
+margin-left:230px;
+width:100%;
+padding:25px;
+}
+
+/* TOPBAR */
+
+.topbar{
+margin-bottom:25px;
+}
+
+.topbar h2{
+color:#1e293b;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+margin-bottom:20px;
+}
+
+.total{
+font-size:22px;
+font-weight:bold;
+color:#2563eb;
+}
+
+/* USER LIST */
+
+.user-list{
+background:white;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+padding:20px;
+}
+
+.user-item{
+padding:10px;
+border-bottom:1px solid #eee;
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.user-item:last-child{
+border-bottom:none;
+}
+
+.user-item i{
+color:#22c55e;
+}

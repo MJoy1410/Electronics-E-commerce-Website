@@ -1,0 +1,175 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Mar 9, 2026, 11:33:34 PM
+    Author     : Trần Minh Tuấn
+*/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial;
+}
+
+body{
+display:flex;
+background:#f4f6fb;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:230px;
+height:100vh;
+background:#1e293b;
+color:white;
+padding:25px 15px;
+position:fixed;
+}
+
+.logo{
+font-size:20px;
+font-weight:bold;
+margin-bottom:30px;
+color:#38bdf8;
+}
+
+.menu a{
+display:block;
+color:white;
+text-decoration:none;
+padding:12px 15px;
+margin-bottom:8px;
+border-radius:6px;
+}
+
+.menu a i{
+margin-right:10px;
+}
+
+.menu a:hover{
+background:#334155;
+}
+
+/* MAIN */
+
+.main{
+margin-left:230px;
+width:100%;
+padding:25px;
+}
+
+/* TOPBAR */
+
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:25px;
+}
+
+.topbar h2{
+color:#1e293b;
+}
+
+/* BUTTON */
+
+.create-btn{
+padding:8px 15px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.create-btn:hover{
+background:#1d4ed8;
+}
+
+/* TABLE */
+
+.table-container{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+padding:12px;
+text-align:left;
+border-bottom:1px solid #eee;
+}
+
+th{
+background:#f1f5f9;
+}
+
+/* ACTION */
+
+.actions i{
+margin-right:10px;
+cursor:pointer;
+}
+
+.edit{
+color:#2563eb;
+}
+
+.delete{
+color:#ef4444;
+}
+
+/* ACTION BUTTON */
+
+.btn{
+    padding:6px 12px;
+    border:none;
+    border-radius:6px;
+    font-size:13px;
+    font-weight:500;
+    cursor:pointer;
+    color:white;
+    margin-right:6px;
+    transition:0.2s;
+}
+
+/* UPDATE */
+
+.update{
+    background:#3b82f6;
+}
+
+.update:hover{
+    background:#2563eb;
+}
+
+/* DELETE */
+
+.delete{
+    background:#ef4444;
+}
+
+.delete:hover{
+    background:#dc2626;
+}
+
+tr:hover{
+    background:#f8fafc;
+}
+td form{
+    display:inline;
+}
+
+td{
+    vertical-align:middle;
+}

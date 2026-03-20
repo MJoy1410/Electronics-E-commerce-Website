@@ -1,0 +1,113 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Mar 12, 2026, 11:02:42 PM
+    Author     : Trần Minh Tuấn
+*/
+
+/* MAIN */
+
+.main{
+    margin-left:230px;
+    width:100%;
+    padding:25px;
+}
+
+/* TITLE */
+
+.title{
+    margin-bottom:25px;
+    color:#1e293b;
+}
+
+/* TABLE */
+
+.table-container{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:12px;
+    text-align:left;
+    border-bottom:1px solid #eee;
+}
+
+th{
+    background:#f1f5f9;
+}
+
+/* STATUS */
+
+.status{
+    padding:5px 10px;
+    border-radius:5px;
+    font-size:13px;
+    font-weight:500;
+}
+
+.pending{
+    background:#fef3c7;
+    color:#92400e;
+}
+
+.shipping{
+    background:#dbeafe;
+    color:#1e40af;
+}
+
+.completed{
+    background:#dcfce7;
+    color:#166534;
+}
+
+.cancelled{
+    background:#fee2e2;
+    color:#991b1b;
+}
+
+/* BUTTON */
+
+.btn{
+    text-decoration:none;
+    padding:6px 12px;
+    border-radius:6px;
+    font-size:13px;
+    font-weight:500;
+    margin-right:6px;
+    color:white;
+    display:inline-block;
+}
+
+.detail{
+    background:#3b82f6;
+}
+
+.detail:hover{
+    background:#2563eb;
+}
+
+.update{
+    background:#10b981;
+}
+
+.update:hover{
+    background:#059669;
+}
+
+.status{
+    display:inline-block;
+    padding:5px 10px;
+    border-radius:5px;
+    font-size:13px;
+    font-weight:500;
+}

@@ -1,0 +1,98 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Mar 9, 2026, 4:46:38 PM
+    Author     : Trần Minh Tuấn
+*/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial;
+}
+
+body{
+display:flex;
+background:#f4f6fb;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:220px;
+height:100vh;
+background:#1e293b;
+color:white;
+padding:25px 15px;
+position:fixed;
+}
+
+.logo{
+font-size:20px;
+font-weight:bold;
+margin-bottom:30px;
+color:#38bdf8;
+}
+
+.menu a{
+display:block;
+color:white;
+text-decoration:none;
+padding:12px 15px;
+margin-bottom:8px;
+border-radius:6px;
+}
+
+.menu a i{
+margin-right:10px;
+}
+
+.menu a:hover{
+background:#334155;
+}
+
+/* MAIN */
+
+.main{
+margin-left:220px;
+width:100%;
+padding:40px;
+}
+
+/* INTRO */
+
+.intro-card{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+max-width:700px;
+}
+
+.intro-card h1{
+color:#2563eb;
+margin-bottom:15px;
+}
+
+.intro-card p{
+color:#475569;
+margin-bottom:10px;
+line-height:1.6;
+}
+
+.shop-btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 18px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+.shop-btn:hover{
+background:#1d4ed8;
+}
